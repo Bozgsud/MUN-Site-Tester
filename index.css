@@ -1,0 +1,64 @@
+.body{
+	margin: 0;
+	background-color: white;
+}
+.bigbox1{
+	width: 100%;
+}
+.topbox0{
+	background-color: #213448;
+	height: 6vh;
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.topbox{
+	background-color: white;
+	height: 14vh;
+	width: 100vw;
+	display: flex;
+	margin-left: 0vw;
+	margin-right: 0vw;
+}
+.logobox{
+	width: 8vw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.logopic{
+height: 12vh;
+width: 6vw;
+}
+.buttonsbox{
+	width: 84vw;
+	display: flex;
+	justify-content: center;
+}
+.justbox{
+	width: 8vw;
+}
+.text1{
+	font-size: 2.5vh;
+	font-family: AdihausDIN, Helvetica, Arial, Helvetica, sans-serif;
+	color: white;
+}
+ a {
+    text-decoration: none;
+    font-size: 3vh;
+    transition-duration: 0.4s;
+    border: none;
+    padding: 3vh 7vh;
+    cursor: pointer;
+    font-family: AdihausDIN, Helvetica, Arial, Helvetica, sans-serif;
+    margin-top: 5vh;
+  }
+.button1{
+    background-color: white;
+    color: #213448;
+  }
+.button1:hover {
+    background-color: white;
+    color: #94B4C1;
+  }
